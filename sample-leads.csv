@@ -1,0 +1,11 @@
+name,company,status,owner,contact,value,notes
+John Smith,TechCorp Inc,lead,Sarah Johnson,john.smith@techcorp.com,25000,Initial contact made through LinkedIn
+Maria Garcia,GreenEnergy Solutions,qualified,Mike Chen,maria.garcia@greenenergy.com,45000,Interested in our ESG compliance package
+David Wilson,Manufacturing Plus,proposal,Sarah Johnson,david.wilson@mfgplus.com,75000,Requested detailed proposal for Q1 implementation
+Lisa Brown,RetailMax,negotiation,Alex Rodriguez,lisa.brown@retailmax.com,35000,Price negotiation in progress
+Robert Taylor,FinanceFirst,won,Mike Chen,robert.taylor@financefirst.com,60000,Contract signed - implementation starts next month
+Jennifer Lee,StartupHub,lost,Sarah Johnson,jennifer.lee@startuphub.com,15000,Chose competitor due to budget constraints
+Michael Davis,ConsultingPro,lead,Alex Rodriguez,michael.davis@consultingpro.com,40000,Warm lead from trade show
+Amanda White,HealthcarePlus,qualified,Mike Chen,amanda.white@healthcareplus.com,55000,Compliance audit needed urgently
+Christopher Moore,LogisticsCorp,proposal,Sarah Johnson,chris.moore@logisticscorp.com,80000,Large enterprise deal - multiple departments
+Jessica Martinez,EcoSolutions,negotiation,Alex Rodriguez,jessica.martinez@ecosolutions.com,30000,Contract terms under review

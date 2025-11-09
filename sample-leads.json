@@ -1,0 +1,76 @@
+{
+  "leads": [
+    {
+      "name": "Emma Thompson",
+      "company": "InnovateNow",
+      "status": "lead",
+      "owner": "Sarah Johnson",
+      "contact": "emma.thompson@innovatenow.com",
+      "value": 32000,
+      "notes": "CEO interested in ESG reporting automation"
+    },
+    {
+      "name": "James Wilson",
+      "company": "BuildRight Construction",
+      "status": "qualified",
+      "owner": "Mike Chen",
+      "contact": "james.wilson@buildright.com",
+      "value": 48000,
+      "notes": "Need compliance tracking for multiple projects"
+    },
+    {
+      "name": "Sophie Anderson",
+      "company": "FoodChain Global",
+      "status": "proposal",
+      "owner": "Alex Rodriguez",
+      "contact": "sophie.anderson@foodchain.com",
+      "value": 65000,
+      "notes": "Supply chain sustainability reporting required"
+    },
+    {
+      "name": "Daniel Kim",
+      "company": "TechStart Ventures",
+      "status": "negotiation",
+      "owner": "Sarah Johnson",
+      "contact": "daniel.kim@techstart.com",
+      "value": 28000,
+      "notes": "Startup package with growth options"
+    },
+    {
+      "name": "Rachel Green",
+      "company": "EnergyFlow Corp",
+      "status": "won",
+      "owner": "Mike Chen",
+      "contact": "rachel.green@energyflow.com",
+      "value": 95000,
+      "notes": "Multi-year contract for renewable energy reporting"
+    },
+    {
+      "name": "Thomas Brown",
+      "company": "LocalBank",
+      "status": "lost",
+      "owner": "Alex Rodriguez",
+      "contact": "thomas.brown@localbank.com",
+      "value": 42000,
+      "notes": "Decided to build internal solution"
+    },
+    {
+      "name": "Olivia Davis",
+      "company": "Fashion Forward",
+      "status": "lead",
+      "owner": "Sarah Johnson",
+      "contact": "olivia.davis@fashionforward.com",
+      "value": 22000,
+      "notes": "Textile industry compliance requirements"
+    },
+    {
+      "name": "William Johnson",
+      "company": "AutoParts Plus",
+      "status": "qualified",
+      "owner": "Mike Chen",
+      "contact": "william.johnson@autoparts.com",
+      "value": 38000,
+      "notes": "Automotive supply chain ESG tracking"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+/* Make sure to process this file with Tailwind CSS and PostCSS */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.glass-card {
+  background: #fff;
+  color: #222;
+  border-radius: 1.5rem;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+  border: 1px solid #e5e7eb;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  transition: box-shadow 0.3s, transform 0.3s;
+  cursor: pointer;
+  will-change: transform;
+}
+.glass-card.magic-bento-card:hover {
+  box-shadow: 0 12px 40px 0 rgba(59, 130, 246, 0.15), 0 8px 32px 0 rgba(31, 38, 135, 0.17);
+  transform: translateY(-8px) scale(1.06) rotate(-1deg);
+  border-color: #3b82f6;
+  z-index: 2;
+}
+.glass-card.magic-bento-card:active {
+  transform: scale(0.98);
+}
+
+/* Dashboard global gradients + accents */
+.app-bg {
+  background: linear-gradient(to bottom right, #1A1A2E 0%, #16213E 50%, #0F3460 100%);
+  color: #fff;
+  font-family: 'Inter', 'Poppins', sans-serif;
+  min-height: 100vh;
+}
+
+.sidebar-bg {
+  background: linear-gradient(to bottom, #16213E 0%, #0F3460 100%);
+}
+
+.header-gradient {
+  background: linear-gradient(to right, #16213E 0%, #0F3460 100%);
+}
+
+/* Accent / borders */
+.accent-border {
+  border-color: #00ADB5;
+}
+
+.accent-gradient {
+  background: linear-gradient(90deg, #00ADB5 0%, #FF5722 100%);
+}
+
+/* Example reusable card gradient */
+.card-gradient {
+  background: linear-gradient(to bottom right, #16213E 0%, #0F3460 100%);
+  border: 1px solid #00ADB5;
+  color: #fff;
+}
+
+/* Smooth transitions */
+.transition-all {
+  transition: all 0.3s ease-in-out;
+}
+
+/* Card hover effects */
+.hover\:shadow-2xl:hover {
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  transform: translateY(-2px);
+}
+
+/* Improved scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1A1A2E;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #00ADB5;
+  border-radius: 4px;
+}
+
+/* Smooth sidebar animation */
+.sidebar-animate {
+  animation: sidebarSlide 0.3s ease-out;
+}
+
+@keyframes sidebarSlide {
+  from {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
